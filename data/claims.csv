@@ -1,0 +1,61 @@
+claim_id,claim_date,province,category,status,claimed_rand
+CLM001,2026-01-01,Western Cape,Motor,Paid,9600
+CLM002,2026-01-22,Gauteng,Motor,Paid,4100
+CLM003,2026-01-03,Limpopo,Motor,Paid,33300
+CLM004,2026-01-18,Limpopo,Motor,Rejected,38400
+CLM005,2026-01-08,KwaZulu-Natal,Personal Accident,Paid,22200
+CLM006,2026-01-25,Limpopo,Motor,Rejected,19900
+CLM007,2026-01-05,Limpopo,Travel,Pending,9100
+CLM008,2026-01-03,KwaZulu-Natal,Motor,Paid,20100
+CLM009,2026-01-26,Gauteng,Travel,Rejected,14200
+CLM010,2026-01-13,Gauteng,Motor,Paid,44950
+CLM011,2026-01-19,Limpopo,Travel,Rejected,1650
+CLM012,2026-01-25,Western Cape,Home,Pending,12900
+CLM013,2026-01-13,Western Cape,Motor,Paid,21150
+CLM014,2026-01-12,Western Cape,Home,Paid,14650
+CLM015,2026-01-20,Limpopo,Motor,Paid,15000
+CLM016,2026-01-15,KwaZulu-Natal,Home,Paid,12200
+CLM017,2026-01-27,Gauteng,Travel,Paid,1300
+CLM018,2026-01-13,Western Cape,Travel,Paid,15000
+CLM019,2026-01-07,KwaZulu-Natal,Travel,Paid,12200
+CLM020,2026-01-09,Limpopo,Home,Paid,14450
+CLM021,2026-02-19,KwaZulu-Natal,Personal Accident,Paid,5000
+CLM022,2026-02-03,Gauteng,Personal Accident,Pending,5400
+CLM023,2026-02-26,KwaZulu-Natal,Home,Paid,20700
+CLM024,2026-02-20,KwaZulu-Natal,Personal Accident,Paid,15650
+CLM025,2026-02-22,Gauteng,Motor,Rejected,29950
+CLM026,2026-02-25,Western Cape,Travel,Paid,11600
+CLM027,2026-02-15,Gauteng,Home,Pending,14450
+CLM028,2026-02-17,Gauteng,Home,Pending,16250
+CLM029,2026-02-05,Western Cape,Home,Rejected,1000
+CLM030,2026-02-16,Gauteng,Travel,Paid,9750
+CLM031,2026-02-08,Gauteng,Travel,Paid,15000
+CLM032,2026-02-03,KwaZulu-Natal,Motor,Pending,41400
+CLM033,2026-02-05,KwaZulu-Natal,Home,Pending,9450
+CLM034,2026-02-17,KwaZulu-Natal,Travel,Pending,14300
+CLM035,2026-02-23,Western Cape,Home,Paid,20100
+CLM036,2026-02-17,KwaZulu-Natal,Personal Accident,Paid,7250
+CLM037,2026-02-11,Gauteng,Motor,Paid,14250
+CLM038,2026-02-01,Gauteng,Home,Rejected,4000
+CLM039,2026-02-03,Gauteng,Home,Pending,4600
+CLM040,2026-02-09,KwaZulu-Natal,Home,Paid,7750
+CLM041,2026-03-08,KwaZulu-Natal,Personal Accident,Pending,6350
+CLM042,2026-03-04,KwaZulu-Natal,Motor,Paid,23500
+CLM043,2026-03-28,Gauteng,Personal Accident,Rejected,18000
+CLM044,2026-03-02,KwaZulu-Natal,Motor,Rejected,43450
+CLM045,2026-03-08,Limpopo,Motor,Paid,25450
+CLM046,2026-03-14,Limpopo,Home,Paid,13750
+CLM047,2026-03-15,Gauteng,Motor,Paid,30150
+CLM048,2026-03-03,Limpopo,Motor,Paid,27350
+CLM049,2026-03-07,KwaZulu-Natal,Personal Accident,Pending,5700
+CLM050,2026-03-01,KwaZulu-Natal,Personal Accident,Paid,21550
+CLM051,2026-03-10,KwaZulu-Natal,Personal Accident,Rejected,20200
+CLM052,2026-03-05,Limpopo,Personal Accident,Paid,2950
+CLM053,2026-03-24,Western Cape,Motor,Paid,32400
+CLM054,2026-03-17,Limpopo,Personal Accident,Paid,14500
+CLM055,2026-03-28,Limpopo,Motor,Paid,5950
+CLM056,2026-03-13,Gauteng,Home,Pending,13600
+CLM057,2026-03-20,Gauteng,Motor,Paid,32350
+CLM058,2026-03-09,Limpopo,Travel,Rejected,8500
+CLM059,2026-03-09,KwaZulu-Natal,Home,Paid,16350
+CLM060,2026-03-11,Gauteng,Personal Accident,Paid,17400
