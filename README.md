@@ -66,6 +66,5 @@ These are results from synthetic data, not findings about an actual insurer or t
 The dataset contains invented claim records, no personal data, no policy exposure and only three months of data. Amounts are whole rand. Paid claims are assumed to be fully settled, and the database is in memory. Therefore the output is not suitable for real-world pricing, underwriting or risk decisions.
 
 
-5. Explain why the approval rate excludes pending claims and why the claim IDs must be unique.
 
 Commit your changes with descriptive messages and be ready to explain the queries and design decisions in an interview.
